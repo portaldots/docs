@@ -31,5 +31,5 @@ description: データベースとメールサーバーの確認ができたら�
 {% hint style="info" %}
 「PortalDotsへようこそ！」の画面が表示されず、 `Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= x.x.x".` のような画面が表示される場合、PHPバージョンの変更が必要です。
 
-[コアサーバーのマニュアル](https://help.coreserver.jp/manual/v2/php-version/)を参考に、PHPバージョンを**8.0以上に変更**してください。
+[コアサーバーのマニュアル](https://help.coreserver.jp/manual/v2/php-version/)を参考に、PHPバージョンを**8.3以上に変更**してください。
 {% endhint %}
